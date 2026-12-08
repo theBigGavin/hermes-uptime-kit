@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T23:40:55.139Z",
+  "generated_at": "2026-12-08T08:37:57.086Z",
   "overall": "operational",
   "components": [
     {
@@ -10,26 +10,14 @@
       "url": "https://thebiggavin.github.io/hermes-uptime-kit/",
       "status": "operational",
       "uptime_90d": 100,
-      "data_days": 1,
-      "latency_avg_ms": 301,
-      "last_check": "2026-12-07T23:40:55.465Z",
+      "data_days": 2,
+      "latency_avg_ms": 460,
+      "last_check": "2026-12-08T08:37:57.551Z",
       "today_checks": [
         {
-          "t": "2026-12-07T01:12:31.732Z",
+          "t": "2026-12-08T08:37:57.551Z",
           "ok": true,
-          "latency_ms": 266,
-          "code": 200
-        },
-        {
-          "t": "2026-12-07T09:54:52.988Z",
-          "ok": true,
-          "latency_ms": 317,
-          "code": 200
-        },
-        {
-          "t": "2026-12-07T23:40:55.465Z",
-          "ok": true,
-          "latency_ms": 321,
+          "latency_ms": 460,
           "code": 200
         }
       ]
