@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T08:40:46.796Z",
+  "generated_at": "2026-12-27T15:41:39.547Z",
   "overall": "operational",
   "components": [
     {
@@ -11,8 +11,8 @@
       "status": "operational",
       "uptime_90d": 100,
       "data_days": 1,
-      "latency_avg_ms": 379,
-      "last_check": "2026-12-27T08:40:47.207Z",
+      "latency_avg_ms": 330,
+      "last_check": "2026-12-27T15:41:39.787Z",
       "today_checks": [
         {
           "t": "2026-12-27T01:59:28.440Z",
@@ -24,6 +24,12 @@
           "t": "2026-12-27T08:40:47.207Z",
           "ok": true,
           "latency_ms": 405,
+          "code": 200
+        },
+        {
+          "t": "2026-12-27T15:41:39.787Z",
+          "ok": true,
+          "latency_ms": 233,
           "code": 200
         }
       ]
